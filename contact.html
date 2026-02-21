@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .loader {
+            margin: 30px auto;
+            border: 6px solid rgba(255,255,255,0.2);
+            border-top: 6px solid #ffffff;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.6;
+        }
+
+.back-btn{
+    position:fixed;
+    bottom:25px;
+    left:25px;
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#343a40;
+    color:white;
+    font-size:20px;
+    text-decoration:none;
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚧 Sedang Maintenance</h1>
+        <div class="loader"></div>
+        <p>Mohon maaf, halaman ini sedang dalam proses perbaikan.<br>
+        Silakan kembali lagi nanti.</p>
+        <div class="footer">©️ Web Store Candi Tikus</div>
+    </div>
+<a href="index.html" class="back-btn">↩️</a>
+</body>
+</html>
